@@ -1,0 +1,64 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.container{
+display: grid;
+grid-template-columns: repeat(5,1fr);
+grid-template-rows: repeat(8,1fr);
+width: 100%;
+height: 100vh;
+gap: 10px;
+grid-template-areas: 
+". image1 image2 image3 ." 
+". image1 image2 image3 ."
+ ". image4 image2 image5 ."
+ ". image4 image2 image5 ."
+ ". image4 image2 image6 ."
+  ". image4 image7 image6 ."
+   ". image4 image7 image6 ."
+    ". . image7 . ."
+;
+}
+.image1{
+    background-image: url(imges/project-1.jpg);
+    grid-area: image1;
+    background-size: cover;
+    background-position: center center;
+}
+.image2{
+    background-image: url(imges/project-2.jpg);
+    grid-area: image2;
+    background-size: cover;
+    background-position: center center;
+}
+.image3{
+    background-image: url(imges/project-3.jpg);
+    background-position: center center;
+    grid-area: image3;
+    background-size: cover;
+}
+.image4{
+    background-image: url(imges/project-4.jpg);
+    background-position: center center;
+    grid-area: image4;
+    background-size: cover;
+}
+.image5{
+    background-image: url(imges/project-5.jpg);
+    background-position: center center;
+    grid-area: image5;
+    background-size: cover;
+}
+.image6{
+    background-image: url(imges/project-6.jpg);
+    background-position: center center;
+    grid-area: image6;
+    background-size: cover;
+}
+.image7{
+    background-image: url(imges/project-7.jpg);
+    background-position: center center;
+    grid-area: image7;
+    background-size: cover;
+}
